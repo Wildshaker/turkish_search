@@ -26,18 +26,15 @@ This package handles those cases with a small set of predictable rules. It is
 dart pub add turkish_search     # or: flutter pub add turkish_search
 ```
 
-The package is **not published on pub.dev yet**, so that command does not work
-for now. Depend on the Git repository instead:
+Or add it to `pubspec.yaml` yourself:
 
 ```yaml
 dependencies:
-  turkish_search:
-    git:
-      url: https://github.com/Wildshaker/turkish_search.git
+  turkish_search: ^0.1.0
 ```
 
-The package is pure Dart. It declares Dart 3.0 as its minimum and has been
-tested with Dart 3.11.5.
+The package is pure Dart and needs Dart 3.0 or later. CI tests it with Dart 3.0.0
+and the current stable release.
 
 ## Quick start
 

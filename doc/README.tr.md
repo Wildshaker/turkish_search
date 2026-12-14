@@ -27,18 +27,15 @@ Paket bunları az sayıda, öngörülebilir kuralla çözer. Bir biçimbilim
 dart pub add turkish_search     # veya: flutter pub add turkish_search
 ```
 
-Paket **henüz pub.dev'de yayımlanmadı**; bu komut şimdilik çalışmaz. Bunun yerine
-Git deposuna bağımlılık ekleyin:
+Ya da `pubspec.yaml` dosyasına kendiniz ekleyin:
 
 ```yaml
 dependencies:
-  turkish_search:
-    git:
-      url: https://github.com/Wildshaker/turkish_search.git
+  turkish_search: ^0.1.0
 ```
 
-Paket saf Dart'tır. Alt sınır olarak Dart 3.0 bildirir; Dart 3.11.5 ile
-denenmiştir.
+Paket saf Dart'tır; Dart 3.0 veya üzeri gerekir. CI, paketi Dart 3.0.0 ve güncel
+kararlı sürümle sınar.
 
 ## Hızlı başlangıç
 
