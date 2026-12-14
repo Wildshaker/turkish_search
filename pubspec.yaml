@@ -1,0 +1,19 @@
+name: turkish_search
+description: >-
+  Dependency-free Turkish text search for Dart and Flutter: İ/ı casing, optional
+  diacritic folding, conservative suffix matching, ranking and highlight ranges.
+version: 0.1.0
+repository: https://github.com/Wildshaker/turkish_search
+issue_tracker: https://github.com/Wildshaker/turkish_search/issues
+topics:
+  - search
+  - turkish
+  - text-processing
+  - localization
+
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  lints: ">=3.0.0 <7.0.0"
+  test: ^1.24.0
